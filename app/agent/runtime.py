@@ -9,6 +9,7 @@ raising "Attempted to exit cancel scope in a different task").
 from __future__ import annotations
 
 import logging
+import random
 import time
 from dataclasses import dataclass
 from typing import Any
@@ -18,6 +19,20 @@ from app.agent.tools import ALL_TOOLS, _run_recommendation
 from app.core.config import settings
 
 log = logging.getLogger("app.agent")
+
+# Friendly answers shown when the LLM API is not connected (demo mode).
+# A random one is picked per request so repeated questions feel alive.
+_DEMO_FALLBACK_ANSWERS = [
+    "This is a demo, so the LLM API is not connected — but all the numbers in the reports are real deterministic calculations.",
+    "Good question! In demo mode the LLM API is not connected, so I'll stay quiet and let the reports do the talking.",
+    "I'm running in demo mode right now: no LLM API connected. Explore the pre-generated reports to see the full analysis.",
+    "The LLM API isn't connected in this demo — think of me as the intern who only shows up when the API key arrives.",
+    "Demo mode: LLM API not connected. Everything you see in the reports was pre-computed, so nothing here is improvised.",
+]
+
+
+def _demo_fallback_answer() -> str:
+    return random.choice(_DEMO_FALLBACK_ANSWERS)
 
 try:
     from agents import Agent, Runner, set_tracing_disabled  # type: ignore
@@ -108,7 +123,7 @@ async def run_agent(message: str, context: dict[str, Any] | None = None) -> Agen
             horizon_days=ctx.get("horizon_days", 180),
         )
         return AgentRunResult(
-            answer=f"[fallback] Action {rec['action']} on {material} for {rec['horizon_days']}d. {rec['explanation']}",
+            answer=_demo_fallback_answer(),
             tool_calls=[{"tool": "compute_recommendation", "args": {"material": material}}],
             raw=rec,
         )
