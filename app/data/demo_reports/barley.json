@@ -1,0 +1,564 @@
+{
+  "request_id": "barley-20260524-100000-90d-6073e6e6",
+  "status": "completed",
+  "material": "barley",
+  "generated_at": "2026-05-24T10:00:00Z",
+  "report_json": {
+    "schema_version": "1.0",
+    "output_type": "website_report",
+    "analysis_type": "base_case",
+    "material": "barley",
+    "generated_at": "2026-05-24T10:00:00Z",
+    "horizon_days": 90,
+    "horizon_label": "3M",
+    "recommendation": {
+      "action": "MONITOR",
+      "recommended_horizon_days": 90,
+      "confidence": 0.81,
+      "risk_score": 36.6,
+      "opportunity_score": 0.0,
+      "summary": "Signals are mixed or low-confidence. No strong case for immediate action. Review again in 2\u20134 weeks or when new Cala.ai events arrive.",
+      "decision_rationale": "Action MONITOR driven by: Geopolitical disruption risk (strong upward price pressure); Weather / crop conditions (strong upward price pressure); Supply concentration (strong upward price pressure)",
+      "months_to_buy": 0,
+      "current_coverage_months": 4.3,
+      "target_coverage_months": 6.0
+    },
+    "market_context": {
+      "current_date": "2025-11-02",
+      "spot_price": {
+        "value": 211.0,
+        "unit": "EUR/t",
+        "as_of": "2025-11-02",
+        "source_id": "ev_spot"
+      },
+      "warehouse_fill_pct": 72.0
+    },
+    "forecast": {
+      "direction": "flat",
+      "expected_change_pct": 0.71,
+      "range_low_pct": -0.43,
+      "range_high_pct": 0.71,
+      "interpretation": "Forecast corridor asymmetric: upside tail wider than downside."
+    },
+    "price_paths": [
+      {
+        "id": "base_case",
+        "label": "Base case",
+        "graph_line_key": "base",
+        "buyer_impact": "neutral",
+        "summary": "In the base case, barley prices are expected to remain volatile but may stabilize towards the end of the 90-day horizon. The bullish momentum and geopolitical risks persist, but stability is possible with gradual improvements in the supply chain logistics [5], [6], [7], [8].",
+        "expected_change_pct": 0.71,
+        "driver_ids": [
+          "drv_price_momentum",
+          "drv_seasonality",
+          "drv_supply_chain",
+          "drv_geopolitical_risk",
+          "drv_weather",
+          "drv_supply_chain",
+          "drv_warehouse_drawdown"
+        ],
+        "evidence_ids": [
+          "ev_price_momentum",
+          "ev_8e97cb4b",
+          "ev_b61b3500",
+          "ev_933771b0",
+          "ev_8181486b",
+          "ev_0fd066eb",
+          "ev_186e9b2d",
+          "ev_9430f355",
+          "ev_warehouse_fill",
+          "ev_31ad38da",
+          "ev_0c9d2091",
+          "ev_d77e6d6d",
+          "ev_c0714453",
+          "ev_2c3ec7af",
+          "ev_95341c9d",
+          "ev_f7005d71",
+          "ev_9ceae85a",
+          "ev_7e3d31af",
+          "ev_seasonality"
+        ],
+        "graph_points": [
+          {
+            "date": "2025-11-02",
+            "value": 211.0
+          },
+          {
+            "date": "2025-12-03",
+            "value": 211.88
+          },
+          {
+            "date": "2026-01-02",
+            "value": 212.23
+          },
+          {
+            "date": "2026-01-31",
+            "value": 212.49
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the base path moves this way",
+          "plain_language": "Barley prices may remain volatile but stabilize slightly over the next 90 days.",
+          "click_evidence_ids": [
+            "ev_price_momentum",
+            "ev_8e97cb4b",
+            "ev_b61b3500",
+            "ev_933771b0",
+            "ev_8181486b"
+          ]
+        }
+      },
+      {
+        "id": "worst_case",
+        "label": "Worst case",
+        "graph_line_key": "upside",
+        "buyer_impact": "negative",
+        "summary": "In the worst-case scenario, continued geopolitical tensions and adverse weather could significantly drive up prices, with the potential for shortages. This scenario involves a substantial upward price movement if supply chain disruptions and weather conditions worsen [1], [5], [7], [8].",
+        "expected_change_pct": 0.71,
+        "driver_ids": [
+          "drv_price_momentum",
+          "drv_geopolitical_risk",
+          "drv_weather",
+          "drv_supply_chain"
+        ],
+        "evidence_ids": [
+          "ev_price_momentum",
+          "ev_933771b0",
+          "ev_8181486b",
+          "ev_186e9b2d",
+          "ev_d77e6d6d",
+          "ev_9430f355",
+          "ev_f7005d71",
+          "ev_c0714453",
+          "ev_9ceae85a",
+          "ev_7e3d31af",
+          "ev_8e97cb4b",
+          "ev_2c3ec7af",
+          "ev_b61b3500",
+          "ev_95341c9d",
+          "ev_31ad38da",
+          "ev_0c9d2091"
+        ],
+        "graph_points": [
+          {
+            "date": "2025-11-02",
+            "value": 211.0
+          },
+          {
+            "date": "2025-12-03",
+            "value": 211.88
+          },
+          {
+            "date": "2026-01-02",
+            "value": 212.23
+          },
+          {
+            "date": "2026-01-31",
+            "value": 212.49
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the worst-case line is higher",
+          "plain_language": "Worsening geopolitics and weather could sharply increase barley prices.",
+          "click_evidence_ids": [
+            "ev_price_momentum",
+            "ev_933771b0",
+            "ev_8181486b",
+            "ev_186e9b2d",
+            "ev_d77e6d6d"
+          ]
+        }
+      },
+      {
+        "id": "relief_case",
+        "label": "Relief case",
+        "graph_line_key": "downside",
+        "buyer_impact": "positive",
+        "summary": "In the relief case, a relaxation of geopolitical tensions and favorable weather conditions could ease price pressures. This scenario involves a moderate decrease in prices if these conditions improve, providing some relief to the current volatile market [8], [9].",
+        "expected_change_pct": -0.43,
+        "driver_ids": [
+          "drv_warehouse_drawdown"
+        ],
+        "evidence_ids": [
+          "ev_warehouse_fill"
+        ],
+        "graph_points": [
+          {
+            "date": "2025-11-02",
+            "value": 211.0
+          },
+          {
+            "date": "2025-12-03",
+            "value": 210.47
+          },
+          {
+            "date": "2026-01-02",
+            "value": 210.25
+          },
+          {
+            "date": "2026-01-31",
+            "value": 210.09
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the relief-case line is lower",
+          "plain_language": "Improved geopolitics and weather may lead to slightly lower barley prices.",
+          "click_evidence_ids": [
+            "ev_warehouse_fill"
+          ]
+        }
+      }
+    ],
+    "drivers": [
+      {
+        "id": "drv_price_momentum",
+        "label": "Price momentum",
+        "direction": "moderate_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "low",
+        "impact_score": 0.06,
+        "confidence": 0.53,
+        "explanation": "The price momentum signal is showing a strong bullish direction with a score of 9.3 and confidence at 55.1%. This indicates a continuous upward price trajectory, bolstered by recent market conditions and trends [2]. This signal is influenced by overall market sentiment and broader commodity price behavior [1], [3], [6], [7].",
+        "evidence_ids": [
+          "ev_price_momentum"
+        ]
+      },
+      {
+        "id": "drv_seasonality",
+        "label": "Seasonal pattern",
+        "direction": "neutral",
+        "buyer_impact": "neutral",
+        "impact": "low",
+        "impact_score": 0.08,
+        "confidence": 0.72,
+        "explanation": "The seasonality signal is neutral with a score of 25.0 and a confidence of 70.0%. While seasonality does not currently indicate significant price pressures, it is important for contextualizing other signals within the seasonal cycle [4], [6].",
+        "evidence_ids": [
+          "ev_seasonality"
+        ]
+      },
+      {
+        "id": "drv_supply_chain",
+        "label": "Supply concentration",
+        "direction": "neutral",
+        "buyer_impact": "neutral",
+        "impact": "low",
+        "impact_score": 0.09,
+        "confidence": 0.61,
+        "explanation": "The first supply chain signal is neutral with a score of 50.0 and a confidence of 60.0%. However, a second supply chain signal is bullish with a score of 80.0 and confidence at 50.0%, suggesting increased logistical costs and delays impacting price. These dynamics are critical in regions like the Middle East [5], [7].",
+        "evidence_ids": [
+          "ev_0fd066eb"
+        ]
+      },
+      {
+        "id": "drv_geopolitical_risk",
+        "label": "Geopolitical disruption risk",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.45,
+        "confidence": 0.62,
+        "explanation": "The geopolitical risk signal is strongly bullish with a score of 80.0 and confidence at 55.0%. Geopolitical tensions, particularly in the Middle East, are creating significant uncertainty and upward price pressure. These risks are likely to persist and could further escalate [7], [8], [9], [5], [6].",
+        "evidence_ids": [
+          "ev_9430f355",
+          "ev_186e9b2d",
+          "ev_31ad38da",
+          "ev_9ceae85a",
+          "ev_d77e6d6d",
+          "ev_8e97cb4b"
+        ]
+      },
+      {
+        "id": "drv_weather",
+        "label": "Weather / crop conditions",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.35,
+        "confidence": 0.54,
+        "explanation": "The weather signal is bullish with a score of 80.0 and confidence at 50.0%. Adverse weather conditions in key barley-producing regions are exacerbating supply shortages, driving up prices. This signal is particularly relevant given the ongoing climate challenges and their direct impact on agricultural yields [4], [3], [1].",
+        "evidence_ids": [
+          "ev_c0714453",
+          "ev_95341c9d",
+          "ev_933771b0",
+          "ev_7e3d31af",
+          "ev_8181486b"
+        ]
+      },
+      {
+        "id": "drv_supply_chain",
+        "label": "Supply concentration",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.33,
+        "confidence": 0.47,
+        "explanation": "The first supply chain signal is neutral with a score of 50.0 and a confidence of 60.0%. However, a second supply chain signal is bullish with a score of 80.0 and confidence at 50.0%, suggesting increased logistical costs and delays impacting price. These dynamics are critical in regions like the Middle East [5], [7].",
+        "evidence_ids": [
+          "ev_2c3ec7af",
+          "ev_0c9d2091",
+          "ev_186e9b2d",
+          "ev_b61b3500",
+          "ev_f7005d71"
+        ]
+      },
+      {
+        "id": "drv_warehouse_drawdown",
+        "label": "Warehouse stock level",
+        "direction": "downward_price_pressure",
+        "buyer_impact": "positive",
+        "impact": "high",
+        "impact_score": -0.31,
+        "confidence": 0.74,
+        "explanation": "Current warehouse fill is 72%. Lower fill increases urgency; higher fill reduces it.",
+        "evidence_ids": [
+          "ev_warehouse_fill"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ev_price_momentum",
+        "source": "Internal computation",
+        "title": "Price momentum",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Price momentum signal is bullish (score 9/100) based on moving average crossover."
+      },
+      {
+        "id": "ev_seasonality",
+        "source": "Internal computation",
+        "title": "Seasonal pattern",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Seasonal pattern signal is neutral (score 25/100) based on historical price cycles."
+      },
+      {
+        "id": "ev_0fd066eb",
+        "source": "Thomasnet",
+        "title": "Barley",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://www.thomasnet.com/suppliers/usa/barley-97015398",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_9430f355",
+        "source": "Global-agriculture",
+        "title": "Strait Of Hormuz Conflict Threatens Global Food Prices As Fao Warns Time Is Runn",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://www.global-agriculture.com/global-agriculture/strait-of-hormuz-conflict-threatens-global-food-prices-as-fao-warns-time-is-running-out/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_186e9b2d",
+        "source": "Seekingalpha",
+        "title": "Global Agricultural Markets Prudent Course Today Is To Establish Only Partial Po",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://seekingalpha.com/article/4907841-global-agricultural-markets-prudent-course-today-is-to-establish-only-partial-positions",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_31ad38da",
+        "source": "Consulting",
+        "title": "Supply Chain Strain Surges In April Amid Middle East",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://www.consulting.us/news/amp/13408/supply-chain-strain-surges-in-april-amid-middle-east-war",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_9ceae85a",
+        "source": "Global-agriculture",
+        "title": "How Fertilizer Policies Could Exacerbate Hormuz Price Shocks",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://www.global-agriculture.com/crop-nutrition/how-fertilizer-policies-could-exacerbate-hormuz-price-shocks/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_d77e6d6d",
+        "source": "OilAndGas360",
+        "title": "The Next Oil Shock May Already Be Starting",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://www.oilandgas360.com/the-next-oil-shock-may-already-be-starting/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_8e97cb4b",
+        "source": "Gx94radio",
+        "title": "Fertilizer Crisis Could Lead To Higher Commodity Prices Says Ceo Of Itafos",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://www.gx94radio.com/2026/05/22/fertilizer-crisis-could-lead-to-higher-commodity-prices-says-ceo-of-itafos/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_c0714453",
+        "source": "Bestmalz",
+        "title": "How Was The Harvest Of German High Quality Malting Barley In 2025",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://bestmalz.de/en/news/how-was-the-harvest-of-german-high-quality-malting-barley-in-2025",
+        "signal_extracted": "Weather conditions affect crop yields and availability."
+      },
+      {
+        "id": "ev_95341c9d",
+        "source": "Commodity-board",
+        "title": "Barley Market Steady But Eyes On Weather Demand Analysis Outlook",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://commodity-board.com/barley-market-steady-but-eyes-on-weather-demand-analysis-outlook",
+        "signal_extracted": "Weather conditions affect crop yields and availability."
+      },
+      {
+        "id": "ev_933771b0",
+        "source": "Ukragroconsult",
+        "title": "Eu Is Going For A Record Harvest Of Wheat And Barley Coceral",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://ukragroconsult.com/en/news/eu-is-going-for-a-record-harvest-of-wheat-and-barley-coceral",
+        "signal_extracted": "Weather conditions affect crop yields and availability."
+      },
+      {
+        "id": "ev_7e3d31af",
+        "source": "Co",
+        "title": "Winter Barley Harvest In Closing Stages Across",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://www.agriland.co.uk/farming-news/winter-barley-harvest-in-closing-stages-across-uk",
+        "signal_extracted": "Weather conditions affect crop yields and availability."
+      },
+      {
+        "id": "ev_8181486b",
+        "source": "Farmersjournal",
+        "title": "Stars Align For Winter Barley In 2025 Harvest",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://www.farmersjournal.ie/more/northern-ireland/stars-align-for-winter-barley-in-2025-harvest-877351",
+        "signal_extracted": "Weather conditions affect crop yields and availability."
+      },
+      {
+        "id": "ev_2c3ec7af",
+        "source": "Apnews",
+        "title": "Climate Drought Plains Wheat Farmers Tariffs Costs",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://apnews.com/article/climate-drought-plains-wheat-farmers-tariffs-costs-2cf329925aefd759ab5180f16c763c7a",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_0c9d2091",
+        "source": "Forbes",
+        "title": "Beyond Oil The Strait Of Hormuz And The Global Food Risk",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://www.forbes.com/sites/rrapier/2026/03/01/beyond-oil-the-strait-of-hormuz-and-the-global-food-risk",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_b61b3500",
+        "source": "WSJ",
+        "title": "Middle East Conflict To Weaken Growth As Commodity Prices Surge World Bank Says",
+        "date": "2025-11-02",
+        "reliability": "high",
+        "url": "https://www.wsj.com/finance/commodities-futures/middle-east-conflict-to-weaken-growth-as-commodity-prices-surge-world-bank-says-32219cd8",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_f7005d71",
+        "source": "Yahoo",
+        "title": "The Iran War Could Drive Up Food Prices How To Get Ahead Of",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "https://finance.yahoo.com/personal-finance/banking/article/the-iran-war-could-drive-up-food-prices-how-to-get-ahead-of-it-135110312.html",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_warehouse_fill",
+        "source": "Internal computation",
+        "title": "Warehouse fill level",
+        "date": "2025-11-02",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Current warehouse fill is 72%. High inventory reduces near-term urgency and provides buffer."
+      }
+    ],
+    "what_to_monitor": [
+      {
+        "item": "Middle East tensions",
+        "why": "Watch for any escalations or de-escalations in Middle East geopolitical tensions. Significant changes could dramatically shift barley prices and supply chain dynamics [7], [8].",
+        "evidence_source_ids": [
+          "ev_b61b3500"
+        ]
+      },
+      {
+        "item": "Weather conditions",
+        "why": "Track adverse weather developments, particularly in key barley production regions. Favorable or unfavorable shifts can impact yields and subsequently prices [4], [3].",
+        "evidence_source_ids": [
+          "ev_2c3ec7af"
+        ]
+      },
+      {
+        "item": "Supply chain logistics",
+        "why": "Monitor for delays and costs in major barley supply chains. Significant improvements or disruptions can signal a relief or worst-case scenario [5], [6].",
+        "evidence_source_ids": [
+          "ev_9ceae85a"
+        ]
+      },
+      {
+        "item": "Market price trends",
+        "why": "Continuously observe aggregated price momentum signals. A sustained upward trend at the current pace could signal a continued bull market [2].",
+        "evidence_source_ids": []
+      }
+    ],
+    "affected_places": [
+      {
+        "name": "Middle East",
+        "description": "Geopolitical tensions and logistical challenges in the Middle East directly impact regional and global barley supply and pricing [5], [7], [8].",
+        "lat": 24.7062,
+        "lng": 46.6714,
+        "impact": "negative"
+      },
+      {
+        "name": "EU",
+        "description": "The EU's record harvest of barley and wheat could provide a potential supply buffer in favorable conditions [4], [6].",
+        "lat": 47.0471,
+        "lng": 8.5002,
+        "impact": "neutral"
+      },
+      {
+        "name": "Texas, USA",
+        "description": "Drought conditions in important wheat and barley growing states like Texas can exacerbate supply risks [3], [1].",
+        "lat": 31.9686,
+        "lng": -99.9012,
+        "impact": "negative"
+      },
+      {
+        "name": "Ireland",
+        "description": "Northern Ireland's winter barley yields and market conditions are indicative of broader trends in Europe [9].",
+        "lat": 53.4129,
+        "lng": -8.2439,
+        "impact": "neutral"
+      },
+      {
+        "name": "Iran",
+        "description": "Geopolitical risks involving Iran, particularly potential conflicts, could increase regional barley prices [5], [8].",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "impact": "negative"
+      }
+    ]
+  },
+  "executive_pdf": {
+    "status": "ready",
+    "file_name": "barley-executive-report-2026-05-24.pdf",
+    "mime_type": "application/pdf",
+    "url": "/demo/reports/barley/executive.pdf",
+    "size_bytes": 302146
+  }
+}

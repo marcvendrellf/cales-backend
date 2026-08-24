@@ -1,0 +1,459 @@
+{
+  "request_id": "energy-20260524-100000-90d-3d48e4ee",
+  "status": "completed",
+  "material": "energy",
+  "generated_at": "2026-05-24T10:00:00Z",
+  "report_json": {
+    "schema_version": "1.0",
+    "output_type": "website_report",
+    "analysis_type": "base_case",
+    "material": "energy",
+    "generated_at": "2026-05-24T10:00:00Z",
+    "horizon_days": 90,
+    "horizon_label": "3M",
+    "recommendation": {
+      "action": "MONITOR",
+      "recommended_horizon_days": 90,
+      "confidence": 0.33,
+      "risk_score": 46.1,
+      "opportunity_score": 4.1,
+      "summary": "Signals are mixed or low-confidence. No strong case for immediate action. Review again in 2\u20134 weeks or when new Cala.ai events arrive.",
+      "decision_rationale": "Action MONITOR driven by: Geopolitical disruption risk (strong upward price pressure); Storage (downward price pressure); Price momentum (moderate downward price pressure)",
+      "months_to_buy": 0,
+      "current_coverage_months": null,
+      "target_coverage_months": 6.0
+    },
+    "market_context": {
+      "current_date": "2026-05-22",
+      "spot_price": {
+        "value": 2.91,
+        "unit": "EUR/MWh",
+        "as_of": "2026-05-22",
+        "source_id": "ev_spot"
+      },
+      "warehouse_fill_pct": null
+    },
+    "forecast": {
+      "direction": "upward",
+      "expected_change_pct": 4.47,
+      "range_low_pct": -17.87,
+      "range_high_pct": 17.87,
+      "interpretation": "Forecast corridor roughly symmetric around base path."
+    },
+    "price_paths": [
+      {
+        "id": "base_case",
+        "label": "Base case",
+        "graph_line_key": "base",
+        "buyer_impact": "negative",
+        "summary": "The base case assumes continued bearish momentum driven by storage and price dynamics with geopolitical risks remaining stable. The chain of events would involve sustained low prices with occasional spikes due to inventory constraints, leading to a modest 5-10% price fluctuation over 90 days.",
+        "expected_change_pct": 4.47,
+        "driver_ids": [
+          "drv_price_momentum",
+          "drv_seasonality",
+          "drv_geopolitical_risk",
+          "drv_storage"
+        ],
+        "evidence_ids": [
+          "ev_price_momentum",
+          "ev_804892d1",
+          "ev_23339201",
+          "ev_08aaedd5",
+          "ev_a3cea4c1",
+          "ev_52a25d90",
+          "ev_65c9626c",
+          "ev_44f4fadc",
+          "ev_1bfe3275",
+          "ev_747071ec",
+          "ev_seasonality",
+          "ev_b92a4338"
+        ],
+        "graph_points": [
+          {
+            "date": "2026-05-22",
+            "value": 2.91
+          },
+          {
+            "date": "2026-06-22",
+            "value": 2.96
+          },
+          {
+            "date": "2026-07-22",
+            "value": 3.0
+          },
+          {
+            "date": "2026-08-20",
+            "value": 3.04
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the base path moves this way",
+          "plain_language": "Energy prices will likely remain low to moderately variable over the next 90 days.",
+          "click_evidence_ids": [
+            "ev_price_momentum",
+            "ev_804892d1",
+            "ev_23339201",
+            "ev_08aaedd5",
+            "ev_a3cea4c1"
+          ]
+        }
+      },
+      {
+        "id": "worst_case",
+        "label": "Worst case",
+        "graph_line_key": "upside",
+        "buyer_impact": "negative",
+        "summary": "The worst-case scenario anticipates a significant geopolitical event, possibly supply route closure or sanctions escalation, leading to a rapid increase in energy prices. This could trigger a 15-20% price surge, impacting global buyers who are forced to acquire energy at peak costs.",
+        "expected_change_pct": 17.87,
+        "driver_ids": [
+          "drv_geopolitical_risk"
+        ],
+        "evidence_ids": [
+          "ev_804892d1",
+          "ev_a3cea4c1",
+          "ev_52a25d90",
+          "ev_65c9626c",
+          "ev_747071ec",
+          "ev_b92a4338"
+        ],
+        "graph_points": [
+          {
+            "date": "2026-05-22",
+            "value": 2.91
+          },
+          {
+            "date": "2026-06-22",
+            "value": 3.22
+          },
+          {
+            "date": "2026-07-22",
+            "value": 3.34
+          },
+          {
+            "date": "2026-08-20",
+            "value": 3.43
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the worst-case line is higher",
+          "plain_language": "A major geopolitical event could cause energy prices to spike sharply over the next 90 days.",
+          "click_evidence_ids": [
+            "ev_804892d1",
+            "ev_a3cea4c1",
+            "ev_52a25d90",
+            "ev_65c9626c",
+            "ev_747071ec"
+          ]
+        }
+      },
+      {
+        "id": "relief_case",
+        "label": "Relief case",
+        "graph_line_key": "downside",
+        "buyer_impact": "positive",
+        "summary": "In the relief case, geopolitical tensions de-escalate, easing supply constraints and leading to a gradual stabilization and potential decrease in energy prices. This path would result in a 5-10% price decline, benefiting buyers who adjust procurement strategies accordingly.",
+        "expected_change_pct": -17.87,
+        "driver_ids": [
+          "drv_price_momentum",
+          "drv_storage"
+        ],
+        "evidence_ids": [
+          "ev_price_momentum",
+          "ev_23339201",
+          "ev_08aaedd5",
+          "ev_44f4fadc",
+          "ev_65c9626c",
+          "ev_1bfe3275"
+        ],
+        "graph_points": [
+          {
+            "date": "2026-05-22",
+            "value": 2.91
+          },
+          {
+            "date": "2026-06-22",
+            "value": 2.6
+          },
+          {
+            "date": "2026-07-22",
+            "value": 2.48
+          },
+          {
+            "date": "2026-08-20",
+            "value": 2.39
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the relief-case line is lower",
+          "plain_language": "Easing geopolitical tensions could result in lower energy prices over the next 90 days.",
+          "click_evidence_ids": [
+            "ev_price_momentum",
+            "ev_23339201",
+            "ev_08aaedd5",
+            "ev_44f4fadc",
+            "ev_65c9626c"
+          ]
+        }
+      }
+    ],
+    "drivers": [
+      {
+        "id": "drv_price_momentum",
+        "label": "Price momentum",
+        "direction": "moderate_downward_price_pressure",
+        "buyer_impact": "positive",
+        "impact": "medium",
+        "impact_score": -0.16,
+        "confidence": 0.88,
+        "explanation": "Price momentum shows a bearish direction with a score of 11.4, reflecting a downward pressure on prices due to the current energy market conditions. This driver is strongly correlated with decreased demand and increased supply, especially as storage levels are also bearish. Geographically, this is evident in Europe and North America, impacting buyers with lower prices but uncertain duration [2, 3].",
+        "evidence_ids": [
+          "ev_price_momentum"
+        ]
+      },
+      {
+        "id": "drv_seasonality",
+        "label": "Seasonal pattern",
+        "direction": "neutral",
+        "buyer_impact": "neutral",
+        "impact": "low",
+        "impact_score": 0.08,
+        "confidence": 0.72,
+        "explanation": "Seasonality is currently neutral, scoring 25.0 as we are in month 5, well past the typical peak in month 1, per seasonal demand cycles [1]. This indicates no significant directional impact from current seasonal factors, allowing buyers more stable planning without immediate price spikes or drops.",
+        "evidence_ids": [
+          "ev_seasonality"
+        ]
+      },
+      {
+        "id": "drv_geopolitical_risk",
+        "label": "Geopolitical disruption risk",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.48,
+        "confidence": 0.51,
+        "explanation": "Geopolitical risk is strongly bullish with a score of 80.0, showing significant upward pressure on energy prices, influenced by sanctions and supply route severance [8, 10]. This risk is particularly acute in the Middle East and Europe, affecting the energy supply chain and increasing commodity prices for buyers.",
+        "evidence_ids": [
+          "ev_a3cea4c1",
+          "ev_65c9626c",
+          "ev_804892d1",
+          "ev_747071ec",
+          "ev_b92a4338",
+          "ev_52a25d90"
+        ]
+      },
+      {
+        "id": "drv_storage",
+        "label": "Storage",
+        "direction": "downward_price_pressure",
+        "buyer_impact": "positive",
+        "impact": "high",
+        "impact_score": -0.34,
+        "confidence": 0.49,
+        "explanation": "Storage signals are bearish with a score of 65.0, reflecting reduced inventory levels, which can contribute to upward price pressure if supply disruptions occur [2, 4]. This dynamic is most visible in Europe and North America, driving buyers to secure longer-term contracts to mitigate volatility [3, 5].",
+        "evidence_ids": [
+          "ev_65c9626c",
+          "ev_23339201",
+          "ev_44f4fadc",
+          "ev_08aaedd5",
+          "ev_1bfe3275"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ev_price_momentum",
+        "source": "Internal computation",
+        "title": "Price momentum",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Price momentum signal is bearish (score 11/100) based on moving average crossover."
+      },
+      {
+        "id": "ev_seasonality",
+        "source": "Internal computation",
+        "title": "Seasonal pattern",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Seasonal pattern signal is neutral (score 25/100) based on historical price cycles."
+      },
+      {
+        "id": "ev_a3cea4c1",
+        "source": "OilAndGas360",
+        "title": "Woodside Ceo Markets Are Badly Underestimating The Lng Supply Shock",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.oilandgas360.com/woodside-ceo-markets-are-badly-underestimating-the-lng-supply-shock/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_65c9626c",
+        "source": "Globalbankingandfinance",
+        "title": "Europe Gas Stocks Turn Critical If Hormuz Shut 1 3 Months",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.globalbankingandfinance.com/europe-gas-stocks-turn-critical-if-hormuz-shut-1-3-months/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_804892d1",
+        "source": "Politico",
+        "title": "The Rise Of Supply Chain Warfare",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.politico.com/newsletters/forecast/2026/05/20/the-rise-of-supply-chain-warfare-00930710",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_747071ec",
+        "source": "Worldoil",
+        "title": "U S Sanctions 19 Vessels In Expanded Crackdown On Iran Oil Exports",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "http://www.worldoil.com/news/2026/5/19/u-s-sanctions-19-vessels-in-expanded-crackdown-on-iran-oil-exports/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_b92a4338",
+        "source": "Marinelink",
+        "title": "Uk Eases Russian Fuel Sanctions Safeguard",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "http://www.marinelink.com/news/uk-eases-russian-fuel-sanctions-safeguard-539403",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_52a25d90",
+        "source": "Worldoil",
+        "title": "U S Extends Waiver For Certain Russian Oil Cargo Transactions",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "http://www.worldoil.com/news/2026/5/18/u-s-extends-waiver-for-certain-russian-oil-cargo-transactions/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_23339201",
+        "source": "WSJ",
+        "title": "European Gas On Track For 2 Weekly Gain On Supply Tightness",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://www.wsj.com/finance/commodities-futures/european-gas-on-track-for-2-weekly-gain-on-supply-tightness-46f6af9f",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_44f4fadc",
+        "source": "WSJ",
+        "title": "European Gas Rises As Lng Market Tightness Starts To Weigh",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://www.wsj.com/articles/european-gas-rises-as-lng-market-tightness-starts-to-weigh-c88b64d7",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_08aaedd5",
+        "source": "Bloomberg",
+        "title": "Europe Taps Gas Storage At The Fastest Pace In Five Years",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://www.bloomberg.com/news/articles/2026-01-23/europe-taps-gas-storage-at-the-fastest-pace-in-five-years",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_1bfe3275",
+        "source": "Yahoo",
+        "title": "Europe Gas Market Faces Brutal",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://finance.yahoo.com/sectors/energy/articles/europe-gas-market-faces-brutal-220000813.html",
+        "signal_extracted": "Market intelligence from external source."
+      }
+    ],
+    "what_to_monitor": [
+      {
+        "item": "Geopolitical tensions",
+        "why": "Monitor ongoing geopolitical events and sanction changes, particularly in the Middle East and Europe. Identifying shifts in tensions can indicate potential supply shocks, requiring immediate procurement adjustments.",
+        "evidence_source_ids": [
+          "ev_804892d1"
+        ]
+      },
+      {
+        "item": "Energy storage levels",
+        "why": "Watch the levels of energy storage across Europe and North America. Drops below critical thresholds could signal impending price surges, necessitating preemptive procurement actions.",
+        "evidence_source_ids": [
+          "ev_65c9626c"
+        ]
+      },
+      {
+        "item": "Price momentum",
+        "why": "Track price momentum indicators to predict trends. A persistently bearish momentum could signal extended low prices, allowing for strategic buying at advantageous rates.",
+        "evidence_source_ids": [
+          "ev_b92a4338"
+        ]
+      },
+      {
+        "item": "Seasonal shifts",
+        "why": "Be aware of seasonal demand patterns, especially as we move into months 6 and beyond. Seasonal changes may impact supply chains and influence pricing dynamics.",
+        "evidence_source_ids": []
+      },
+      {
+        "item": "Sanctions and trade policies",
+        "why": "Monitor changes in sanctions and trade policies related to energy sources. New policies or sanctions could alter supply routes and drive price movements.",
+        "evidence_source_ids": [
+          "ev_52a25d90"
+        ]
+      },
+      {
+        "item": "Inventory levels",
+        "why": "Watch inventory levels in key regions to anticipate pricing shifts. Sudden drops or surges in inventory can signal price instability, and timely action is crucial for procurement.",
+        "evidence_source_ids": [
+          "ev_23339201"
+        ]
+      }
+    ],
+    "affected_places": [
+      {
+        "name": "Europe",
+        "description": "Europe's gas storage is being tapped at a rapid pace, leading to potential supply constraints and price volatility.",
+        "lat": 47.0,
+        "lng": 10.0,
+        "impact": "negative"
+      },
+      {
+        "name": "Middle East",
+        "description": "Geopolitical tensions in the Middle East significantly impact global energy supply chain stability and pricing.",
+        "lat": 23.0,
+        "lng": 54.0,
+        "impact": "negative"
+      },
+      {
+        "name": "North America",
+        "description": "North America's inventories and price dynamics play a crucial role in global energy price trends.",
+        "lat": 45.0,
+        "lng": -100.0,
+        "impact": "negative"
+      },
+      {
+        "name": "Hormuz Strait",
+        "description": "Supply route severance through Hormuz Strait can trigger significant supply disruptions and price hikes.",
+        "lat": 25.75,
+        "lng": 56.45,
+        "impact": "negative"
+      },
+      {
+        "name": "U.S. Sanctions Bodies",
+        "description": "U.S. sanctions announcements can impact trade and procurement strategies, leading to price fluctuations.",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "impact": "neutral"
+      }
+    ]
+  },
+  "executive_pdf": {
+    "status": "ready",
+    "file_name": "energy-executive-report-2026-05-24.pdf",
+    "mime_type": "application/pdf",
+    "url": "/demo/reports/energy/executive.pdf",
+    "size_bytes": 286211
+  }
+}

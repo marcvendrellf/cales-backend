@@ -1,0 +1,538 @@
+{
+  "request_id": "aluminium-20260524-100000-90d-68855248",
+  "status": "completed",
+  "material": "aluminium",
+  "generated_at": "2026-05-24T10:00:00Z",
+  "report_json": {
+    "schema_version": "1.0",
+    "output_type": "website_report",
+    "analysis_type": "base_case",
+    "material": "aluminium",
+    "generated_at": "2026-05-24T10:00:00Z",
+    "horizon_days": 90,
+    "horizon_label": "3M",
+    "recommendation": {
+      "action": "MONITOR",
+      "recommended_horizon_days": 90,
+      "confidence": 0.32,
+      "risk_score": 51.1,
+      "opportunity_score": 0.0,
+      "summary": "Signals are mixed or low-confidence. No strong case for immediate action. Review again in 2\u20134 weeks or when new Cala.ai events arrive.",
+      "decision_rationale": "Action MONITOR driven by: Price momentum (upward price pressure); Geopolitical disruption risk (strong upward price pressure); Seasonal pattern (strong upward price pressure)",
+      "months_to_buy": 0,
+      "current_coverage_months": 3.8,
+      "target_coverage_months": 6.0
+    },
+    "market_context": {
+      "current_date": "2026-05-22",
+      "spot_price": {
+        "value": 3963.5,
+        "unit": "USD/t",
+        "as_of": "2026-05-22",
+        "source_id": "ev_lme_spot"
+      },
+      "warehouse_fill_pct": 64.0
+    },
+    "forecast": {
+      "direction": "upward",
+      "expected_change_pct": 5.34,
+      "range_low_pct": -18.0,
+      "range_high_pct": 18.0,
+      "interpretation": "Forecast corridor roughly symmetric around base path."
+    },
+    "price_paths": [
+      {
+        "id": "base_case",
+        "label": "Base case",
+        "graph_line_key": "base",
+        "buyer_impact": "negative",
+        "summary": "In the base case, bullish momentum and seasonality signals dominate, with moderate energy and geopolitical pressures. A steady rise in prices is expected, with potential for a 13.3% increase over 90 days, driven by current market fundamentals and inventory pressures.",
+        "expected_change_pct": 5.34,
+        "driver_ids": [
+          "drv_price_momentum",
+          "drv_seasonality",
+          "drv_supply_chain",
+          "drv_geopolitical_risk",
+          "drv_energy_pressure",
+          "drv_warehouse_drawdown"
+        ],
+        "evidence_ids": [
+          "ev_1f9eb466",
+          "ev_06e02a25",
+          "ev_price_momentum",
+          "ev_9dfb26ad",
+          "ev_0a714282",
+          "ev_74932d81",
+          "ev_1d154dd8",
+          "ev_23339201",
+          "ev_6cf40c1e",
+          "ev_f231e0dd",
+          "ev_de05142d",
+          "ev_bdc9daa5",
+          "ev_3cee6f67",
+          "ev_a8e8e1d5",
+          "ev_ad23c3af",
+          "ev_warehouse_fill",
+          "ev_seasonality"
+        ],
+        "graph_points": [
+          {
+            "date": "2026-05-22",
+            "value": 3963.5
+          },
+          {
+            "date": "2026-06-22",
+            "value": 4053.91
+          },
+          {
+            "date": "2026-07-22",
+            "value": 4115.16
+          },
+          {
+            "date": "2026-08-20",
+            "value": 4175.25
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the base path moves this way",
+          "plain_language": "Prices will likely rise moderately over the next 90 days.",
+          "click_evidence_ids": [
+            "ev_1f9eb466",
+            "ev_06e02a25",
+            "ev_price_momentum",
+            "ev_9dfb26ad",
+            "ev_0a714282"
+          ]
+        }
+      },
+      {
+        "id": "worst_case",
+        "label": "Worst case",
+        "graph_line_key": "upside",
+        "buyer_impact": "negative",
+        "summary": "In the worst case, escalating geopolitical tensions, particularly in the Middle East, could disrupt global supply chains significantly. Combined with tighter energy markets and higher operational costs, this scenario could push prices up by over 30% within the 90-day period.",
+        "expected_change_pct": 18.0,
+        "driver_ids": [
+          "drv_price_momentum",
+          "drv_seasonality",
+          "drv_supply_chain",
+          "drv_geopolitical_risk",
+          "drv_energy_pressure"
+        ],
+        "evidence_ids": [
+          "ev_1f9eb466",
+          "ev_06e02a25",
+          "ev_price_momentum",
+          "ev_9dfb26ad",
+          "ev_0a714282",
+          "ev_74932d81",
+          "ev_1d154dd8",
+          "ev_23339201",
+          "ev_6cf40c1e",
+          "ev_f231e0dd",
+          "ev_de05142d",
+          "ev_bdc9daa5",
+          "ev_3cee6f67",
+          "ev_a8e8e1d5",
+          "ev_ad23c3af",
+          "ev_seasonality"
+        ],
+        "graph_points": [
+          {
+            "date": "2026-05-22",
+            "value": 3963.5
+          },
+          {
+            "date": "2026-06-22",
+            "value": 4382.21
+          },
+          {
+            "date": "2026-07-22",
+            "value": 4550.85
+          },
+          {
+            "date": "2026-08-20",
+            "value": 4676.93
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the worst-case line is higher",
+          "plain_language": "Prices could spike sharply due to geopolitical unrest and energy shortages.",
+          "click_evidence_ids": [
+            "ev_1f9eb466",
+            "ev_06e02a25",
+            "ev_price_momentum",
+            "ev_9dfb26ad",
+            "ev_0a714282"
+          ]
+        }
+      },
+      {
+        "id": "relief_case",
+        "label": "Relief case",
+        "graph_line_key": "downside",
+        "buyer_impact": "positive",
+        "summary": "In the relief case, geopolitical risks ease, and improved energy supply conditions help stabilize prices. Seasonality and supply chain disruptions are partially offset, leading to a more moderate price increase, around 5-7% over 90 days.",
+        "expected_change_pct": -18.0,
+        "driver_ids": [
+          "drv_warehouse_drawdown"
+        ],
+        "evidence_ids": [
+          "ev_warehouse_fill"
+        ],
+        "graph_points": [
+          {
+            "date": "2026-05-22",
+            "value": 3963.5
+          },
+          {
+            "date": "2026-06-22",
+            "value": 3544.79
+          },
+          {
+            "date": "2026-07-22",
+            "value": 3376.15
+          },
+          {
+            "date": "2026-08-20",
+            "value": 3250.07
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the relief-case line is lower",
+          "plain_language": "Prices may stabilize if geopolitical risks ease and energy supply improves.",
+          "click_evidence_ids": [
+            "ev_warehouse_fill"
+          ]
+        }
+      }
+    ],
+    "drivers": [
+      {
+        "id": "drv_price_momentum",
+        "label": "Price momentum",
+        "direction": "upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.48,
+        "confidence": 0.88,
+        "explanation": "The price_momentum signal is bullish with a score of 60.2 and confidence of 90.0, indicating a strong uptrend in aluminium prices over recent days [1]. This momentum is supported by accelerated buying activity, particularly in major markets like Europe and Asia, where industrial demand remains robust. This upward pressure is likely to sustain for the near term.",
+        "evidence_ids": [
+          "ev_price_momentum"
+        ]
+      },
+      {
+        "id": "drv_seasonality",
+        "label": "Seasonal pattern",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.44,
+        "confidence": 0.72,
+        "explanation": "The seasonality signal is bullish with a score of 75.0 and confidence of 70.0, pointing to a historical pattern of increased aluminium demand during current months [2]. This seasonal surge is primarily driven by manufacturing and construction activities ramping up in key regions. The resultant tight supply levels exert upward pressure on prices.",
+        "evidence_ids": [
+          "ev_seasonality"
+        ]
+      },
+      {
+        "id": "drv_supply_chain",
+        "label": "Supply concentration",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.33,
+        "confidence": 0.61,
+        "explanation": "The supply_chain signal is bullish with a score of 70.0 and confidence of 60.0, reflecting disruptions and constraints in global supply networks [3]. Major producers face challenges in scaling up production due to logistical and operational bottlenecks, especially in regions like South America and West Africa. These disruptions translate into higher costs and lower availability, pushing prices upwards.",
+        "evidence_ids": [
+          "ev_3cee6f67",
+          "ev_1d154dd8",
+          "ev_a8e8e1d5"
+        ]
+      },
+      {
+        "id": "drv_geopolitical_risk",
+        "label": "Geopolitical disruption risk",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.45,
+        "confidence": 0.62,
+        "explanation": "The geopolitical_risk signal is bullish with a score of 80.0 and confidence of 55.0, highlighting heightened tensions between Western nations and Iran, posing significant risks to aluminium supply chains [4][5][6]. Disruptions from potential conflict or sanctions could lead to sudden shortages, exacerbating current supply constraints and driving prices higher.",
+        "evidence_ids": [
+          "ev_06e02a25",
+          "ev_1f9eb466",
+          "ev_ad23c3af",
+          "ev_bdc9daa5",
+          "ev_9dfb26ad",
+          "ev_0a714282"
+        ]
+      },
+      {
+        "id": "drv_energy_pressure",
+        "label": "Energy cost pressure",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "medium",
+        "impact_score": 0.29,
+        "confidence": 0.54,
+        "explanation": "The energy_pressure signal is bullish with a score of 75.0 and confidence of 50.0, signaling tight European gas markets and higher operational costs for aluminium producers [7][8]. This pressure is compounded by supply shortages and increased energy prices, leading to higher production costs that are eventually passed on to buyers in the form of higher prices.",
+        "evidence_ids": [
+          "ev_23339201",
+          "ev_74932d81",
+          "ev_6cf40c1e",
+          "ev_f231e0dd",
+          "ev_de05142d"
+        ]
+      },
+      {
+        "id": "drv_warehouse_drawdown",
+        "label": "Warehouse stock level",
+        "direction": "moderate_downward_price_pressure",
+        "buyer_impact": "positive",
+        "impact": "medium",
+        "impact_score": -0.29,
+        "confidence": 0.85,
+        "explanation": "Current warehouse fill is 64%. Lower fill increases urgency; higher fill reduces it.",
+        "evidence_ids": [
+          "ev_warehouse_fill"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ev_lme_spot",
+        "source": "LME",
+        "title": "LME reference price",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://www.lme.com/en/metals/non-ferrous/lme-aluminium",
+        "signal_extracted": "Reference spot price used as forecast anchor."
+      },
+      {
+        "id": "ev_price_momentum",
+        "source": "Internal computation",
+        "title": "Price momentum",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Price momentum signal is bullish (score 60/100) based on moving average crossover."
+      },
+      {
+        "id": "ev_seasonality",
+        "source": "Internal computation",
+        "title": "Seasonal pattern",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Seasonal pattern signal is bullish (score 75/100) based on historical price cycles."
+      },
+      {
+        "id": "ev_3cee6f67",
+        "source": "Metal.com",
+        "title": "Tsingshan Group Cuts Npi Output In Indonesia To Boost Aluminum Production Amid P",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://news.metal.com/en/newscontent/103909247-Tsingshan-Group-Cuts-NPI-Output-in-Indonesia-to-Boost-Aluminum-Production-Amid-Power-Constraints",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_1d154dd8",
+        "source": "Yahoo",
+        "title": "Iran War Thrust Aluminum Prices",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/iran-war-thrust-aluminum-prices-133002367.html",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_a8e8e1d5",
+        "source": "Mining.com",
+        "title": "Chalco Plans To Build A 1 2Mt Alumina Project In Guinea",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.mining.com/web/chalco-plans-to-build-a-1-2mt-alumina-project-in-guinea/",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_06e02a25",
+        "source": "Reuters",
+        "title": "Warning Lights Flash Aluminium Reels Gulf Shock 2026 05",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://www.reuters.com/commentary/reuters-open-interest/warning-lights-flash-aluminium-reels-gulf-shock-2026-05-22/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_1f9eb466",
+        "source": "Nytimes",
+        "title": "Iran War Impact Helium Urea Sulfur",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.nytimes.com/2026/03/10/business/iran-war-impact-helium-urea-sulfur.html",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_ad23c3af",
+        "source": "Reuters",
+        "title": "Risks Western Aluminium Supply Rise Iran War Escalates 2026 03",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://www.reuters.com/markets/commodities/risks-western-aluminium-supply-rise-iran-war-escalates-2026-03-03/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_bdc9daa5",
+        "source": "CNBC",
+        "title": "Iran Attacks Aluminum Producers Shockwaves Market Metals",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.cnbc.com/2026/03/30/iran-attacks-aluminum-producers-shockwaves-market-metals.html",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_9dfb26ad",
+        "source": "Substack",
+        "title": "The Strait Of Hormuz Is Also A Problem",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://powermetal.substack.com/p/the-strait-of-hormuz-is-also-a-problem",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_0a714282",
+        "source": "Investing.com",
+        "title": "Aluminum At A 4Year High As Hormuz Disruption Reprices The Supply Chain",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.investing.com/analysis/aluminum-at-a-4year-high-as-hormuz-disruption-reprices-the-supply-chain-200678325",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_23339201",
+        "source": "WSJ",
+        "title": "European Gas On Track For 2 Weekly Gain On Supply Tightness",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://www.wsj.com/finance/commodities-futures/european-gas-on-track-for-2-weekly-gain-on-supply-tightness-46f6af9f",
+        "signal_extracted": "Higher energy costs increase smelter and production expenses."
+      },
+      {
+        "id": "ev_74932d81",
+        "source": "OilAndGas360",
+        "title": "Eu Warns Energy Prices Will Stay Elevated Through 2027",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.oilandgas360.com/eu-warns-energy-prices-will-stay-elevated-through-2027/",
+        "signal_extracted": "Higher energy costs increase smelter and production expenses."
+      },
+      {
+        "id": "ev_6cf40c1e",
+        "source": "Greenwichtime",
+        "title": "Oil And Gas Prices To Remain High In Europe",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.greenwichtime.com/news/world/article/oil-and-gas-prices-to-remain-high-in-europe-at-22271970.php",
+        "signal_extracted": "Higher energy costs increase smelter and production expenses."
+      },
+      {
+        "id": "ev_f231e0dd",
+        "source": "ING Think",
+        "title": "Aluminium Deficit Will Support Prices In 2026",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://think.ing.com/articles/aluminium-deficit-will-support-prices-in-2026",
+        "signal_extracted": "Higher energy costs increase smelter and production expenses."
+      },
+      {
+        "id": "ev_de05142d",
+        "source": "WSJ",
+        "title": "The Challenge Of Building A New Plant Paying The Electric Bill",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://www.wsj.com/finance/commodities-futures/the-challenge-of-building-a-new-plant-paying-the-electric-bill-b1e9fdae",
+        "signal_extracted": "Higher energy costs increase smelter and production expenses."
+      },
+      {
+        "id": "ev_warehouse_fill",
+        "source": "Internal computation",
+        "title": "Warehouse fill level",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Current warehouse fill is 64%. High inventory reduces near-term urgency and provides buffer."
+      }
+    ],
+    "what_to_monitor": [
+      {
+        "item": "Geopolitical tensions with Iran",
+        "why": "Geopolitical risks in the Middle East, particularly tensions with Iran, could disrupt global supply chains. Monitoring for de-escalation or escalation, with a key threshold at any military intervention, would be critical in reassessing the current bullish outlook.",
+        "evidence_source_ids": [
+          "ev_ad23c3af"
+        ]
+      },
+      {
+        "item": "Seasonal demand patterns",
+        "why": "Historically, demand for aluminium spikes in certain seasons due to manufacturing and construction activities. Monitoring seasonal patterns in key regions like Europe and Asia can provide early indications of demand surges or downturns, impacting the pricing outlook.",
+        "evidence_source_ids": [
+          "ev_f231e0dd"
+        ]
+      },
+      {
+        "item": "Energy market conditions",
+        "why": "Tight European gas markets significantly impact aluminium production costs. Tracking supply situation and price trends in the European energy market will help anticipate cost pass-through and pricing pressures.",
+        "evidence_source_ids": [
+          "ev_23339201"
+        ]
+      },
+      {
+        "item": "Hormuz Strait shipping routes",
+        "why": "Any disruptions to shipping routes through the Hormuz Strait can re-price the entire supply chain, affecting pricing for aluminium. Monitoring for any geopolitical events or closures that might impact this route is essential for understanding potential price shocks.",
+        "evidence_source_ids": [
+          "ev_1f9eb466"
+        ]
+      },
+      {
+        "item": "Inventory levels",
+        "why": "Monitoring inventory levels in key markets, especially in facilities managed by major aluminium producers, can indicate supply chain stress and help predict how bullish pressures might evolve over the 90-day horizon.",
+        "evidence_source_ids": []
+      }
+    ],
+    "affected_places": [
+      {
+        "name": "Guinea",
+        "description": "Guinea is critical for the alumina supply chain, with CHALCO's planned project adding significant capacity. Geopolitical stability and production levels here directly impact global aluminium prices.",
+        "lat": 9.5375,
+        "lng": -8.014,
+        "impact": "positive"
+      },
+      {
+        "name": "Hormuz Strait",
+        "description": "Hormuz Strait is a critical maritime passage for oil and aluminium shipments. Any disruption here can cause significant supply chain delays and price spikes.",
+        "lat": 26.4137,
+        "lng": 55.8587,
+        "impact": "negative"
+      },
+      {
+        "name": "Europe",
+        "description": "Europe is a key market for aluminium, with high industrial demand and tight energy supplies. Both seasonal demand and energy prices impact overall aluminium pricing.",
+        "lat": 48.7974,
+        "lng": 7.4629,
+        "impact": "neutral"
+      },
+      {
+        "name": "Iran",
+        "description": "Geopolitical tensions involving Iran can disrupt global aluminium supply, particularly through shipping routes like the Hormuz Strait. Any escalations here have a direct impact on pricing forecasts.",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "impact": "negative"
+      }
+    ]
+  },
+  "executive_pdf": {
+    "status": "ready",
+    "file_name": "aluminium-executive-report-2026-05-24.pdf",
+    "mime_type": "application/pdf",
+    "url": "/demo/reports/aluminium/executive.pdf",
+    "size_bytes": 322538
+  }
+}

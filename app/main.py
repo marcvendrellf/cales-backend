@@ -3,7 +3,7 @@ import logging
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api.routes import agent, compat, forecasts, health, materials, recommendations, signals, prices
+from app.api.routes import agent, compat, demo, forecasts, health, materials, recommendations, signals, prices
 from app.core.config import settings
 from app.db.session import create_tables
 
@@ -43,6 +43,7 @@ def create_app() -> FastAPI:
     app.include_router(recommendations.router)
     app.include_router(agent.router)
     app.include_router(agent.reports_router)
+    app.include_router(demo.router)
     app.include_router(prices.router)
     return app
 

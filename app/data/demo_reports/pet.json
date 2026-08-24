@@ -1,0 +1,671 @@
+{
+  "request_id": "pet-20260524-100000-90d-ff096543",
+  "status": "completed",
+  "material": "pet",
+  "generated_at": "2026-05-24T10:00:00Z",
+  "report_json": {
+    "schema_version": "1.0",
+    "output_type": "website_report",
+    "analysis_type": "base_case",
+    "material": "pet",
+    "generated_at": "2026-05-24T10:00:00Z",
+    "horizon_days": 90,
+    "horizon_label": "3M",
+    "recommendation": {
+      "action": "MONITOR",
+      "recommended_horizon_days": 90,
+      "confidence": 0.28,
+      "risk_score": 41.6,
+      "opportunity_score": 6.1,
+      "summary": "Signals are mixed or low-confidence. No strong case for immediate action. Review again in 2\u20134 weeks or when new Cala.ai events arrive.",
+      "decision_rationale": "Action MONITOR driven by: Geopolitical disruption risk (strong upward price pressure); Regulation (strong upward price pressure); Oil derivatives (strong upward price pressure)",
+      "months_to_buy": 0,
+      "current_coverage_months": 3.4,
+      "target_coverage_months": 6.0
+    },
+    "market_context": {
+      "current_date": "2026-05-22",
+      "spot_price": {
+        "value": 103.54,
+        "unit": "USD/t",
+        "as_of": "2026-05-22",
+        "source_id": "ev_spot"
+      },
+      "warehouse_fill_pct": 57.0
+    },
+    "forecast": {
+      "direction": "downward",
+      "expected_change_pct": -4.04,
+      "range_low_pct": -18.0,
+      "range_high_pct": 18.0,
+      "interpretation": "Forecast corridor roughly symmetric around base path."
+    },
+    "price_paths": [
+      {
+        "id": "base_case",
+        "label": "Base case",
+        "graph_line_key": "base",
+        "buyer_impact": "positive",
+        "summary": "In the base case, the PET market maintains a stable price trajectory without significant disruptions. Neutral seasonality and imports, balanced by geopolitical and oil derivative pressures, suggest a moderate outlook. Prices are expected to remain relatively stable with some upward pressure, requiring continued monitoring.",
+        "expected_change_pct": -4.04,
+        "driver_ids": [
+          "drv_price_momentum",
+          "drv_seasonality",
+          "drv_supply_chain",
+          "drv_geopolitical_risk",
+          "drv_oil_derivatives",
+          "drv_imports",
+          "drv_regulation",
+          "drv_warehouse_drawdown"
+        ],
+        "evidence_ids": [
+          "ev_price_momentum",
+          "ev_bfffa181",
+          "ev_e22b14fe",
+          "ev_1c453331",
+          "ev_seasonality",
+          "ev_9058c8c2",
+          "ev_382dab34",
+          "ev_ad65bf4e",
+          "ev_92ae6377",
+          "ev_a702640c",
+          "ev_f560727e",
+          "ev_5f78224c",
+          "ev_d98110d3",
+          "ev_5afd1079",
+          "ev_a4016d5a",
+          "ev_79f34a77",
+          "ev_b193ce58",
+          "ev_70de49bc",
+          "ev_warehouse_fill",
+          "ev_48dcd078",
+          "ev_0e721ad4",
+          "ev_13793c68",
+          "ev_21fdb6a5",
+          "ev_e0a8b4ae",
+          "ev_5a45bc71",
+          "ev_a1eee809",
+          "ev_9d4917c8",
+          "ev_71fdc3aa"
+        ],
+        "graph_points": [
+          {
+            "date": "2026-05-22",
+            "value": 103.54
+          },
+          {
+            "date": "2026-06-22",
+            "value": 102.34
+          },
+          {
+            "date": "2026-07-22",
+            "value": 100.81
+          },
+          {
+            "date": "2026-08-20",
+            "value": 99.36
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the base path moves this way",
+          "plain_language": "PET prices remain stable with some upward pressure.",
+          "click_evidence_ids": [
+            "ev_price_momentum",
+            "ev_bfffa181",
+            "ev_e22b14fe",
+            "ev_1c453331",
+            "ev_seasonality"
+          ]
+        }
+      },
+      {
+        "id": "worst_case",
+        "label": "Worst case",
+        "graph_line_key": "upside",
+        "buyer_impact": "negative",
+        "summary": "In the worst-case scenario, heightened geopolitical tensions, combined with rising oil derivative costs, could lead to severe supply disruptions. The EU's anti-dumping investigations and new regulations amplify this risk, potentially causing a significant spike in PET prices.",
+        "expected_change_pct": 18.0,
+        "driver_ids": [
+          "drv_price_momentum",
+          "drv_geopolitical_risk",
+          "drv_oil_derivatives",
+          "drv_regulation"
+        ],
+        "evidence_ids": [
+          "ev_price_momentum",
+          "ev_e0a8b4ae",
+          "ev_f560727e",
+          "ev_e22b14fe",
+          "ev_0e721ad4",
+          "ev_21fdb6a5",
+          "ev_5f78224c",
+          "ev_1c453331",
+          "ev_d98110d3",
+          "ev_79f34a77",
+          "ev_13793c68",
+          "ev_5a45bc71",
+          "ev_70de49bc",
+          "ev_9d4917c8",
+          "ev_382dab34",
+          "ev_ad65bf4e"
+        ],
+        "graph_points": [
+          {
+            "date": "2026-05-22",
+            "value": 103.54
+          },
+          {
+            "date": "2026-06-22",
+            "value": 114.48
+          },
+          {
+            "date": "2026-07-22",
+            "value": 118.88
+          },
+          {
+            "date": "2026-08-20",
+            "value": 122.18
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the worst-case line is higher",
+          "plain_language": "Severe price spikes due to geopolitical tensions.",
+          "click_evidence_ids": [
+            "ev_price_momentum",
+            "ev_e0a8b4ae",
+            "ev_f560727e",
+            "ev_e22b14fe",
+            "ev_0e721ad4"
+          ]
+        }
+      },
+      {
+        "id": "relief_case",
+        "label": "Relief case",
+        "graph_line_key": "downside",
+        "buyer_impact": "positive",
+        "summary": "In the relief case, geopolitical stabilization and a decline in oil derivative costs would alleviate supply pressures. This scenario would lead to a moderate decline or stabilization in PET prices, providing some relief to buyers.",
+        "expected_change_pct": -18.0,
+        "driver_ids": [
+          "drv_warehouse_drawdown"
+        ],
+        "evidence_ids": [
+          "ev_warehouse_fill"
+        ],
+        "graph_points": [
+          {
+            "date": "2026-05-22",
+            "value": 103.54
+          },
+          {
+            "date": "2026-06-22",
+            "value": 92.6
+          },
+          {
+            "date": "2026-07-22",
+            "value": 88.2
+          },
+          {
+            "date": "2026-08-20",
+            "value": 84.9
+          }
+        ],
+        "explainability": {
+          "click_title": "Why the relief-case line is lower",
+          "plain_language": "Stable or slightly declining prices with geopolitical stability.",
+          "click_evidence_ids": [
+            "ev_warehouse_fill"
+          ]
+        }
+      }
+    ],
+    "drivers": [
+      {
+        "id": "drv_price_momentum",
+        "label": "Price momentum",
+        "direction": "upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "medium",
+        "impact_score": 0.24,
+        "confidence": 0.52,
+        "explanation": "The price momentum signal is bullish at 56.2, driven by recent market behavior indicating upward trajectory. The 5-day acceleration at +0.36% [4] reflects growing bullish sentiment in PET pricing, with rising demand and supply constraints. This trend puts upward pressure on prices.",
+        "evidence_ids": [
+          "ev_price_momentum"
+        ]
+      },
+      {
+        "id": "drv_seasonality",
+        "label": "Seasonal pattern",
+        "direction": "neutral",
+        "buyer_impact": "neutral",
+        "impact": "low",
+        "impact_score": 0.08,
+        "confidence": 0.72,
+        "explanation": "Seasonality shows a neutral trend with a score of 25.0, indicating no significant periodic pattern influencing PET prices currently. This signal is stable despite cyclical fluctuations often seen in the industry [2].",
+        "evidence_ids": [
+          "ev_seasonality"
+        ]
+      },
+      {
+        "id": "drv_supply_chain",
+        "label": "Supply concentration",
+        "direction": "neutral",
+        "buyer_impact": "neutral",
+        "impact": "low",
+        "impact_score": 0.09,
+        "confidence": 0.61,
+        "explanation": "The supply chain signal is neutral at 50.0, reflecting a balanced current situation. However, anti-dumping investigations affect Vietnam and China [7], adding potential disruptions. The neutral stance implies stable market conditions but with underlying risks.",
+        "evidence_ids": [
+          "ev_bfffa181",
+          "ev_5afd1079",
+          "ev_a4016d5a",
+          "ev_a1eee809",
+          "ev_48dcd078"
+        ]
+      },
+      {
+        "id": "drv_geopolitical_risk",
+        "label": "Geopolitical disruption risk",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.45,
+        "confidence": 0.62,
+        "explanation": "Geopolitical risk is strongly bullish at 80.0, influenced by geopolitical uncertainties [1], such as tensions around the Strait of Hormuz [9]. These risks can lead to supply disruptions, significantly raising PET prices due to reduced supply.",
+        "evidence_ids": [
+          "ev_5a45bc71",
+          "ev_79f34a77",
+          "ev_70de49bc",
+          "ev_13793c68",
+          "ev_9d4917c8",
+          "ev_1c453331"
+        ]
+      },
+      {
+        "id": "drv_oil_derivatives",
+        "label": "Oil derivatives",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.35,
+        "confidence": 0.45,
+        "explanation": "Oil derivatives are bullish at 80.0, indicating increased costs for PET production due to rising oil prices. High geopolitical tensions [1], [9] amplify this risk, leading to upward pressure on PET prices.",
+        "evidence_ids": [
+          "ev_e22b14fe",
+          "ev_5f78224c",
+          "ev_5a45bc71",
+          "ev_ad65bf4e",
+          "ev_e0a8b4ae"
+        ]
+      },
+      {
+        "id": "drv_imports",
+        "label": "Imports",
+        "direction": "neutral",
+        "buyer_impact": "neutral",
+        "impact": "low",
+        "impact_score": 0.02,
+        "confidence": 0.45,
+        "explanation": "Imports signal is neutral at 45.0, indicating no significant\u8fdb\u53e3\u4fe1\u53f7\u4e2d\u6027\uff0c\u5f97\u5206\u4e3a45.0\uff0c\u8868\u660e\u8fdb\u53e3\u5bf9PET\u4ef7\u683c\u6ca1\u6709\u663e\u8457\u5f71\u54cd\u3002\u5c3d\u7ba1\u5b58\u5728\u53cd\u503e\u9500\u8c03\u67e5\uff0c\u4f46\u5f53\u524d\u5e02\u573a\u8f83\u4e3a\u7a33\u5b9a\uff0c\u5bf9\u4e70\u5bb6\u7684\u91c7\u8d2d\u7b56\u7565\u5f71\u54cd\u8f83\u5c0f\u3002",
+        "evidence_ids": [
+          "ev_b193ce58",
+          "ev_71fdc3aa",
+          "ev_92ae6377",
+          "ev_a702640c",
+          "ev_9058c8c2"
+        ]
+      },
+      {
+        "id": "drv_regulation",
+        "label": "Regulation",
+        "direction": "strong_upward_price_pressure",
+        "buyer_impact": "negative",
+        "impact": "high",
+        "impact_score": 0.44,
+        "confidence": 0.53,
+        "explanation": "The regulation signal is bullish at 70.0, reflecting new EU packaging and waste regulations [8] that could lead to increased costs and supply disruptions. These regulations impact PET production and import policies, putting upward pressure on prices.",
+        "evidence_ids": [
+          "ev_0e721ad4",
+          "ev_21fdb6a5",
+          "ev_f560727e",
+          "ev_382dab34",
+          "ev_d98110d3"
+        ]
+      },
+      {
+        "id": "drv_warehouse_drawdown",
+        "label": "Warehouse stock level",
+        "direction": "moderate_downward_price_pressure",
+        "buyer_impact": "positive",
+        "impact": "medium",
+        "impact_score": -0.18,
+        "confidence": 0.87,
+        "explanation": "Current warehouse fill is 57%. Lower fill increases urgency; higher fill reduces it.",
+        "evidence_ids": [
+          "ev_warehouse_fill"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ev_price_momentum",
+        "source": "Internal computation",
+        "title": "Price momentum",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Price momentum signal is bullish (score 56/100) based on moving average crossover."
+      },
+      {
+        "id": "ev_seasonality",
+        "source": "Internal computation",
+        "title": "Seasonal pattern",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Seasonal pattern signal is neutral (score 25/100) based on historical price cycles."
+      },
+      {
+        "id": "ev_bfffa181",
+        "source": "Kochtechsolutions",
+        "title": "Another Milestone At Koch Technology Solutions Successful Launch Of Sinopec Yizh",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.kochtechsolutions.com/another-milestone-at-koch-technology-solutions-successful-launch-of-sinopec-yizheng-chemical-fibres-3-million-tons-pta-project-2/",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_5afd1079",
+        "source": "Alpek",
+        "title": "Purified Terephalic Acid",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.alpek.com/products-solutions/purified-terephalic-acid-pta/",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_a4016d5a",
+        "source": "Ril",
+        "title": "Pr1004201501",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.ril.com/sites/default/files/2023-01/PR1004201501.pdf",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_a1eee809",
+        "source": "Eastman",
+        "title": "Purified Terephalic Acid",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.eastman.com/en/products/product-detail/71001808/purified-terephalic-acid-pta",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_48dcd078",
+        "source": "Indoramaventures",
+        "title": "Indorama Ventures Europe Netherland",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.indoramaventures.com/storage/downloads/product/feedstock/pta/Indorama-Ventures-Europe-Netherland.pdf",
+        "signal_extracted": "Producer concentration affects supply tightness."
+      },
+      {
+        "id": "ev_5a45bc71",
+        "source": "Icis",
+        "title": "Petchem Price Rises Confirm Inflation Risk As Strait Of Hormuz Remains Closed",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.icis.com/chemicals-and-the-economy/2026/05/petchem-price-rises-confirm-inflation-risk-as-strait-of-hormuz-remains-closed/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_79f34a77",
+        "source": "Yahoo",
+        "title": "Analysis Iran War Chokes Petrochemical",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://finance.yahoo.com/sectors/energy/articles/analysis-iran-war-chokes-petrochemical-123058198.html",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_70de49bc",
+        "source": "Yahoo",
+        "title": "Strait Hormuz Crisis Chokes Packaging",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://finance.yahoo.com/sectors/energy/articles/strait-hormuz-crisis-chokes-packaging-090805834.html",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_13793c68",
+        "source": "Yahoo",
+        "title": "Packaging Became Casualty Iran",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://finance.yahoo.com/sectors/energy/articles/packaging-became-casualty-iran-war-072321723.html",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_9d4917c8",
+        "source": "Yahoo",
+        "title": "Iran War Oil Shock Causes",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://finance.yahoo.com/sectors/energy/articles/iran-war-oil-shock-causes-070000646.html",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_1c453331",
+        "source": "Beautyindependent",
+        "title": "War Iran Straining Both Beauty Indies Conglomerates",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.beautyindependent.com/war-iran-straining-both-beauty-indies-conglomerates/",
+        "signal_extracted": "Geopolitical events can disrupt sourcing or logistics."
+      },
+      {
+        "id": "ev_e22b14fe",
+        "source": "Oilprice",
+        "title": "Trumps Iran Dilemma Can Only Be Delayed For So Long",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://oilprice.com/Geopolitics/Middle-East/Trumps-Iran-Dilemma-Can-Only-Be-Delayed-for-So-Long.html",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_5f78224c",
+        "source": "Yahoo",
+        "title": "Iran War Hits Asias Polyester",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://sg.finance.yahoo.com/news/iran-war-hits-asias-polyester-050244991.html",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_ad65bf4e",
+        "source": "Yahoo",
+        "title": "Analysis Iran War Chokes Petrochemical",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://ca.finance.yahoo.com/news/analysis-iran-war-chokes-petrochemical-123058067.html",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_e0a8b4ae",
+        "source": "Bloomberg",
+        "title": "China S Petrochemical Producers Idle Capacity As Margins Crumble",
+        "date": "2026-05-22",
+        "reliability": "high",
+        "url": "https://www.bloomberg.com/news/articles/2026-04-15/china-s-petrochemical-producers-idle-capacity-as-margins-crumble",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_b193ce58",
+        "source": "Europa",
+        "title": "European Commission Acts Protect Eu Industry Pet Plastic Dumping 2023 11 28",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://policy.trade.ec.europa.eu/news/european-commission-acts-protect-eu-industry-pet-plastic-dumping-2023-11-28_en",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_71fdc3aa",
+        "source": "Europa",
+        "title": "Commission Protects Eu Industry Pet Plastic Dumping Next Five Years 2024 04 03",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://policy.trade.ec.europa.eu/news/commission-protects-eu-industry-pet-plastic-dumping-next-five-years-2024-04-03_en",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_92ae6377",
+        "source": "Europa",
+        "title": "Eu Investigates Allegations Dumping Pet Plastic Vietnam 2025 05 22",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://policy.trade.ec.europa.eu/news/eu-investigates-allegations-dumping-pet-plastic-vietnam-2025-05-22_en?prefLang=it",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_a702640c",
+        "source": "Europa",
+        "title": "Eu Investigates Allegations Dumping Pet Plastic Vietnam 2025 05 22",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://policy.trade.ec.europa.eu/news/eu-investigates-allegations-dumping-pet-plastic-vietnam-2025-05-22_ga",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_9058c8c2",
+        "source": "Agenceurope",
+        "title": "Eu Opens Anti Dumping Investigations Into Certain Chinese Tyres And Vietnamese P",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://agenceurope.eu/en/bulletin/article/13647/12/eu-opens-anti-dumping-investigations-into-certain-chinese-tyres-and-vietnamese-polyethylene-terephthalate",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_0e721ad4",
+        "source": "Tuv",
+        "title": "Ppwr",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://consulting.tuv.com/en/services/sustainability/ppwr",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_21fdb6a5",
+        "source": "Co",
+        "title": "Eu Packaging Packaging Waste Regulation",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.impact-solutions.co.uk/eu-packaging-packaging-waste-regulation",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_f560727e",
+        "source": "Packaging-journal",
+        "title": "Eu Packaging Regulation",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://packaging-journal.de/en/eu-packaging-regulation",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_382dab34",
+        "source": "Assent",
+        "title": "New Eu Packaging Packaging Waste Regulation",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://www.assent.com/blog/new-eu-packaging-packaging-waste-regulation",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_d98110d3",
+        "source": "Packagingpost",
+        "title": "Navigating The Ppwr Directive Key Deadlines And Compliance Insights For The Pack",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "https://packagingpost.com/2025/03/17/navigating-the-ppwr-directive-key-deadlines-and-compliance-insights-for-the-packaging-industry",
+        "signal_extracted": "Market intelligence from external source."
+      },
+      {
+        "id": "ev_warehouse_fill",
+        "source": "Internal computation",
+        "title": "Warehouse fill level",
+        "date": "2026-05-22",
+        "reliability": "medium",
+        "url": "",
+        "signal_extracted": "Current warehouse fill is 57%. High inventory reduces near-term urgency and provides buffer."
+      }
+    ],
+    "what_to_monitor": [
+      {
+        "item": "Geopolitical Tensions",
+        "why": "Watch for any escalation in tensions, particularly around the Strait of Hormuz [1], [9]. Increased tensions could significantly disrupt supply and raise PET prices. Procurement strategies should include contingency plans for unexpected supply shocks.",
+        "evidence_source_ids": [
+          "ev_9d4917c8"
+        ]
+      },
+      {
+        "item": "Oil Derivative Costs",
+        "why": "Monitor oil prices closely as they directly impact the cost of PET production. Any rise in oil costs will translate to higher PET prices. Buyers should consider long-term contracts or hedging strategies to mitigate price volatility.",
+        "evidence_source_ids": [
+          "ev_9058c8c2"
+        ]
+      },
+      {
+        "item": "EU Packaging Regulations",
+        "why": "New EU regulations [6], [8] could lead to increased production costs and supply disruptions. Watch for updates on these policies, which may require adjustments in procurement strategies to remain compliant.",
+        "evidence_source_ids": [
+          "ev_b193ce58"
+        ]
+      },
+      {
+        "item": "Anti-Dumping Investigations",
+        "why": "Keep an eye on anti-dumping investigations, particularly in Vietnam and China [7]. If these investigations lead to tariffs or import restrictions, they will increase PET prices. Strategic procurement may involve diversifying supply chains to mitigate these impacts.",
+        "evidence_source_ids": [
+          "ev_a702640c"
+        ]
+      }
+    ],
+    "affected_places": [
+      {
+        "name": "Strait of Hormuz",
+        "description": "This strategic waterway is a critical oil and gas transit point, influencing PET prices due to its role in transporting oil derivatives. Geopolitical tensions here pose significant supply risks.",
+        "lat": 25.782213626027026,
+        "lng": 56.085522,
+        "impact": "negative"
+      },
+      {
+        "name": "Ho Chi Minh City, Vietnam",
+        "description": "An important manufacturing and trade hub in Vietnam, where ongoing anti-dumping investigations could disrupt PET imports and increase costs.",
+        "lat": 10.76208435662108,
+        "lng": 106.66834252929688,
+        "impact": "negative"
+      },
+      {
+        "name": "Shanghai, China",
+        "description": "A major industrial city involved in PET production and distribution. Regulatory changes, including anti-dumping investigations, could impact supply chains and prices.",
+        "lat": 31.230391023307916,
+        "lng": 121.473789453125,
+        "impact": "negative"
+      },
+      {
+        "name": "Brussels, Belgium",
+        "description": "The EU headquarters influences PET trade regulations and policies, including recent packaging waste regulations that may affect supplier costs and availability.",
+        "lat": 50.85033955076383,
+        "lng": 4.351765108039856,
+        "impact": "neutral"
+      }
+    ]
+  },
+  "executive_pdf": {
+    "status": "ready",
+    "file_name": "pet-executive-report-2026-05-24.pdf",
+    "mime_type": "application/pdf",
+    "url": "/demo/reports/pet/executive.pdf",
+    "size_bytes": 328258
+  }
+}
