@@ -23,11 +23,11 @@ log = logging.getLogger("app.agent")
 # Friendly answers shown when the LLM API is not connected (demo mode).
 # A random one is picked per request so repeated questions feel alive.
 _DEMO_FALLBACK_ANSWERS = [
-    "This is a demo, so the LLM API is not connected — but all the numbers in the reports are real deterministic calculations.",
-    "Good question! In demo mode the LLM API is not connected, so I'll stay quiet and let the reports do the talking.",
-    "I'm running in demo mode right now: no LLM API connected. Explore the pre-generated reports to see the full analysis.",
-    "The LLM API isn't connected in this demo — think of me as the intern who only shows up when the API key arrives.",
-    "Demo mode: LLM API not connected. Everything you see in the reports was pre-computed, so nothing here is improvised.",
+    "Hi there! 👋 This is a demo, so the LLM API is not connected. The reports still show real deterministic calculations, though!",
+    "Good question! The LLM API is not connected in this demo, so I'll stay quiet and let the reports do the talking.",
+    "I'm running in demo mode right now, with no LLM API connected. Open one of the pre-generated reports to see the full analysis!",
+    "The LLM API isn't connected in this demo. Think of me as the intern who only shows up once the API key arrives!",
+    "Demo mode here! No LLM API connected, but everything in the reports was pre-computed, so nothing is improvised.",
 ]
 
 
@@ -110,23 +110,13 @@ async def run_agent(message: str, context: dict[str, Any] | None = None) -> Agen
         bool(settings.hf_token) if settings.llm_provider == "hf" else bool(settings.groq_api_key)
     )
     if not _SDK_AVAILABLE or not have_llm_key:
-        material = ctx.get("material", "barley")
-        priority = ctx.get("priority_profile", "balanced")
         log.warning(
-            "SDK unavailable or LLM key empty (provider=%s) — deterministic fallback for %s",
+            "SDK unavailable or LLM key empty (provider=%s) — demo fallback answer",
             settings.llm_provider,
-            material,
         )
-        rec = _run_recommendation(
-            material=material,
-            priority_profile=priority,
-            horizon_days=ctx.get("horizon_days", 180),
-        )
-        return AgentRunResult(
-            answer=_demo_fallback_answer(),
-            tool_calls=[{"tool": "compute_recommendation", "args": {"material": material}}],
-            raw=rec,
-        )
+        # Demo mode: no LLM connected, so answer with a friendly notice instead
+        # of running the deterministic pipeline (which needs a valid material).
+        return AgentRunResult(answer=_demo_fallback_answer(), tool_calls=[])
 
     # Default path: multi-agent orchestrator.
     use_legacy = bool(ctx.get("legacy_single_agent"))
